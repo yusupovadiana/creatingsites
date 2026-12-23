@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  background: #fff6e8;
+  font-family: Arial, sans-serif;
+  color: #634b32;
+}
+
+.container {
+  max-width: 750px;
+  margin: auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #9e5f38;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: 30px 0 60px;
+  background: #f1d2a8;
+  border-radius: 8px;
+}
+
+.menu > li {
+  position: relative;
+  flex: 1;
+  text-align: center;
+}
+
+.menu a {
+  display: block;
+  padding: 15px 10px;
+  color: #634b32;
+  text-decoration: none;
+}
+
+.menu > li > a:hover {
+  background: #b96f45;
+  color: white;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  padding: 5px;
+  margin: 0;
+  list-style: none;
+  background: #fff1dc;
+  border-radius: 0 0 8px 8px;
+  z-index: 2;
+}
+
+.menu > li:hover .submenu,
+.menu > li:focus-within .submenu {
+  display: block;
+}
+
+.submenu a {
+  padding: 12px 5px;
+}
+
+.submenu a:hover {
+  background: #d69a67;
+  border-radius: 5px;
+}
+
+.lists {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.lists > div {
+  padding: 15px;
+  background: #fff6e8;
+  border-radius: 8px;
+  min-width: 170px;
+}
+
+h3 {
+  color: #9e5f38;
+}
+
+.circle {
+  list-style-type: circle;
+}
+
+.square {
+  list-style-type: square;
+}
+
+.roman {
+  list-style-type: upper-roman;
+}
+
+.lists li::marker {
+  color: #9e5f38;
+}

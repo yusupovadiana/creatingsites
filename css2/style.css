@@ -1,0 +1,94 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 15px;
+  background: #edf5f1;
+  font-family: Arial, sans-serif;
+  color: #36554a;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px;
+  background: #fbfffd;
+  border-radius: 18px;
+  border: 1px solid #d5e8df;
+}
+
+h1 {
+  text-align: center;
+  color: #23705a;
+  font-size: 30px;
+}
+
+.intro {
+  text-align: center;
+  color: #5d7d71;
+  margin-bottom: 35px;
+}
+
+h2 {
+  color: #397b65;
+  font-size: 19px;
+  border-bottom: 1px solid #bdded0;
+  padding-bottom: 10px;
+  margin-top: 30px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.serif { font-family: "Times New Roman", serif; }
+.sans { font-family: Arial, sans-serif; }
+.mono { font-family: "Courier New", monospace; }
+.cursive { font-family: cursive; }
+.fantasy { font-family: fantasy; }
+
+.normal { font-style: normal; }
+.oblique { font-style: oblique; }
+.italic { font-style: italic; }
+
+.small-caps { font-variant: small-caps; }
+
+.weight1 { font-weight: 300; }
+.weight2 { font-weight: 400; }
+.weight3 { font-weight: 600; }
+.weight4 { font-weight: 700; }
+.weight5 { font-weight: 900; }
+
+.size1 { font-size: 12px; }
+.size2 { font-size: 18px; }
+.size3 { font-size: 26px; }
+
+.underline { text-decoration: underline; }
+.overline { text-decoration: overline; }
+.through { text-decoration: line-through; }
+.none { text-decoration: none; }
+
+.left { text-align: left; }
+.center { text-align: center; }
+.right { text-align: right; }
+.justify { text-align: justify; }
+
+.indent { text-indent: 30px; }
+
+.capitalize { text-transform: capitalize; }
+.uppercase { text-transform: uppercase; }
+.lowercase { text-transform: lowercase; }
+
+.word { word-spacing: 10px; }
+.letter { letter-spacing: 4px; }
+.line {
+  line-height: 2;
+  max-width: 350px;
+}
+
+.font-short {
+  font: italic small-caps bold 20px Georgia, serif;
+}

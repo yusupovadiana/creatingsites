@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Учебный дневник</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Личный учебный портал</h1>
+    </header>
+
+    <div id="menu">
+        <a href="#" onclick="first(); return false;">Учёба</a>
+        <a href="#" onclick="second(); return false;">Отдых</a>
+        <a href="#" onclick="third(); return false;">Хобби</a>
+        <a href="#" onclick="fourth(); return false;">Путешествия</a>
+    </div>
+
+    <div id="submenu1" class="submenu">
+        <a href="#">Конспекты</a>
+        <a href="#">Упражнения</a>
+        <a href="#">Зачёты</a>
+    </div>
+
+    <div id="submenu2" class="submenu">
+        <a href="#">Киносезон</a>
+        <a href="#">Любимые треки</a>
+        <a href="#">Вечерние прогулки</a>
+    </div>
+
+    <div id="submenu3" class="submenu">
+        <a href="#">Графика</a>
+        <a href="#">Натюрморты</a>
+        <a href="#">Хореография</a>
+    </div>
+
+    <div id="submenu4" class="submenu">
+        <a href="#">Европа</a>
+        <a href="#">Азия</a>
+        <a href="#">Америка</a>
+    </div>
+
+    <main>
+        <h2>Анкета студента</h2>
+
+        <p>Заполните информацию о себе:</p>
+
+        <form>
+            <label>Фамилия:</label>
+            <input type="text" onclick="info('Фамилия')" placeholder="Введите фамилию">
+
+            <label>Имя:</label>
+            <input type="text" onclick="info('Имя')" placeholder="Введите имя">
+
+            <label>Отчество:</label>
+            <input type="text" onclick="info('Отчество')" placeholder="Введите отчество">
+
+            <button type="button" onclick="alert('Данные заполнены!')">
+                Отправить
+            </button>
+        </form>
+    </main>
+
+    <footer>
+        Учебный проект | 2026
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анкета участника</title>
+    <style>
+        body { margin: 0; padding: 35px; background: #edf5f8; font-family: Arial, sans-serif; color: #2f4b56; }
+        form { max-width: 520px; margin: auto; padding: 25px 35px; background: #fff; border: 1px solid #c9dde5; border-radius: 14px; }
+        h2 { text-align: center; color: #4a7d8e; }
+        input[type="text"], textarea, select { width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #9cb8c4; border-radius: 6px; }
+        input[type="submit"] { background: #5d93a4; color: white; }
+        input[type="reset"] { background: #dae8ed; color: #2f4b56; }
+        input[type="submit"], input[type="reset"] { border: 0; border-radius: 6px; padding: 9px 16px; }
+    </style>
+</head>
+<body>
+   <form>
+
+    <h2>Анкета участника клуба</h2>
+
+    <p>Имя:</p>
+    <input type="text" name="name">
+
+    <p>Фамилия:</p>
+    <input type="text" name="surname">
+
+    <p>Возраст:</p>
+    <input type="text" name="age">
+
+    <p>Email:</p>
+    <input type="text" name="email">
+
+    <p>Предпочитаемый формат общения:</p>
+    <input type="radio" name="choice" value="1"> Занятие очно<br>
+    <input type="radio" name="choice" value="2"> Занятие онлайн<br>
+    <input type="radio" name="choice" value="3"> Комбинированный формат
+
+    <p>Выберите любимый цвет:</p>
+    <select name="color" size="3">
+        <option>Бирюзовый</option>
+        <option>Лавандовый</option>
+        <option>Оливковый</option>
+        <option>Песочный</option>
+    </select>
+
+    <p>Расскажите о себе:</p>
+    <textarea name="about" rows="5" cols="35"></textarea>
+
+    <p>
+        <input type="submit" value="Отправить">
+        <input type="reset" value="Очистить">
+    </p>
+
+</form>
+</body>
+</html>
