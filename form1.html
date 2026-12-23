@@ -3,55 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Запись на фотопрогулку</title>
+    <title>Форма регистрации</title>
     <style>
         body { margin: 0; padding: 35px; background: #edf5f8; font-family: Arial, sans-serif; color: #2f4b56; }
-        form { max-width: 520px; margin: auto; padding: 25px 35px; background: #fff; border: 1px solid #c9dde5; border-radius: 14px; }
-        h2 { text-align: center; color: #4a7d8e; }
-        input[type="text"], textarea, select { width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #9cb8c4; border-radius: 6px; }
+        form { display: grid; grid-template-columns: auto 1fr; gap: 16px; max-width: 520px; margin: auto; padding: 25px 35px; background: #fff; border: 1px solid #c9dde5; border-radius: 14px; }
+        form > label, form > span { text-align: right; }
+        h2 { grid-column: 2; margin: 0; color: #4a7d8e; }
+        input[type="text"], input[type="email"], input[type="password"] { width: 100%; max-width: 220px; }
+        select { justify-self: start; }
+        p { grid-column: 2; text-align: right; margin: 0; }
+        input:not([type="radio"]), textarea, select { box-sizing: border-box; padding: 8px; border: 1px solid #9cb8c4; border-radius: 6px; }
         input[type="submit"] { background: #5d93a4; color: white; }
         input[type="reset"] { background: #dae8ed; color: #2f4b56; }
         input[type="submit"], input[type="reset"] { border: 0; border-radius: 6px; padding: 9px 16px; }
     </style>
 </head>
 <body>
-   <form>
+    <form method="post">
+        <h2>Форма регистрации</h2>
+        <label for="name">Имя</label>
+        <input type="text" id="name" name="name">
 
-    <h2>Заявка на прогулку с камерой</h2>
+        <label for="email">e-mail</label>
+        <input type="email" id="email" name="email">
 
-    <p>Как вас зовут?</p>
-    <input type="text" name="name">
+        <label for="password">Пароль</label>
+        <input type="password" id="password" name="password">
 
-    <p>Ваша фамилия</p>
-    <input type="text" name="surname">
+        <label for="repeat">Повтор пароля</label>
+        <input type="password" id="repeat" name="repeat">
 
-    <p>Сколько вам лет?</p>
-    <input type="text" name="age">
+        <span>Пол</span>
+        <div>
+            <label><input type="radio" name="gender" value="male" checked>мужской</label>
+            <label><input type="radio" name="gender" value="female">женский</label>
+        </div>
 
-    <p>Куда прислать маршрут?</p>
-    <input type="text" name="email">
+        <label for="hobbies">Увлечения</label>
+        <select id="hobbies" name="hobbies" size="7" multiple>
+            <option selected>компьютеры</option>
+            <option>спорт</option>
+            <option>игры</option>
+            <option>животные</option>
+            <option>автомобили</option>
+            <option>клубы</option>
+            <option>музыка</option>
+        </select>
 
-    <p>Когда вам удобно снимать?</p>
-    <input type="radio" name="choice" value="1"> На рассвете<br>
-    <input type="radio" name="choice" value="2"> В середине дня<br>
-    <input type="radio" name="choice" value="3"> Перед закатом
+        <label for="wishes">Ваши пожелания</label>
+        <textarea id="wishes" name="wishes" rows="4" cols="35"></textarea>
 
-    <p>Какой цвет будем искать в кадре?</p>
-    <select name="color" size="3">
-        <option>Медный</option>
-        <option>Янтарный</option>
-        <option>Хвойный</option>
-        <option>Графитовый</option>
-    </select>
-
-    <p>Что вы хотели бы научиться снимать?</p>
-    <textarea name="about" rows="5" cols="35"></textarea>
-
-    <p>
-        <input type="submit" value="Подать заявку">
-        <input type="reset" value="Заполнить заново">
-    </p>
-
-</form>
+        <p>
+            <input type="submit" value="Отправить">
+            <input type="reset" value="Очистить">
+        </p>
+    </form>
 </body>
 </html>
