@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Анкета участника</title>
+    <title>Запись на фотопрогулку</title>
     <style>
         body { margin: 0; padding: 35px; background: #edf5f8; font-family: Arial, sans-serif; color: #2f4b56; }
         form { max-width: 520px; margin: auto; padding: 25px 35px; background: #fff; border: 1px solid #c9dde5; border-radius: 14px; }
@@ -17,39 +17,39 @@
 <body>
    <form>
 
-    <h2>Анкета участника клуба</h2>
+    <h2>Заявка на прогулку с камерой</h2>
 
-    <p>Имя:</p>
+    <p>Как вас зовут?</p>
     <input type="text" name="name">
 
-    <p>Фамилия:</p>
+    <p>Ваша фамилия</p>
     <input type="text" name="surname">
 
-    <p>Возраст:</p>
+    <p>Сколько вам лет?</p>
     <input type="text" name="age">
 
-    <p>Email:</p>
+    <p>Куда прислать маршрут?</p>
     <input type="text" name="email">
 
-    <p>Предпочитаемый формат общения:</p>
-    <input type="radio" name="choice" value="1"> Занятие очно<br>
-    <input type="radio" name="choice" value="2"> Занятие онлайн<br>
-    <input type="radio" name="choice" value="3"> Комбинированный формат
+    <p>Когда вам удобно снимать?</p>
+    <input type="radio" name="choice" value="1"> На рассвете<br>
+    <input type="radio" name="choice" value="2"> В середине дня<br>
+    <input type="radio" name="choice" value="3"> Перед закатом
 
-    <p>Выберите любимый цвет:</p>
+    <p>Какой цвет будем искать в кадре?</p>
     <select name="color" size="3">
-        <option>Бирюзовый</option>
-        <option>Лавандовый</option>
-        <option>Оливковый</option>
-        <option>Песочный</option>
+        <option>Медный</option>
+        <option>Янтарный</option>
+        <option>Хвойный</option>
+        <option>Графитовый</option>
     </select>
 
-    <p>Расскажите о себе:</p>
+    <p>Что вы хотели бы научиться снимать?</p>
     <textarea name="about" rows="5" cols="35"></textarea>
 
     <p>
-        <input type="submit" value="Отправить">
-        <input type="reset" value="Очистить">
+        <input type="submit" value="Подать заявку">
+        <input type="reset" value="Заполнить заново">
     </p>
 
 </form>

@@ -3,70 +3,70 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Учебный дневник</title>
+    <title>Клуб начинающих фотографов</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
 
     <header>
-        <h1>Личный учебный портал</h1>
+        <h1>Фотоклуб «Выдержка»</h1>
     </header>
 
     <div id="menu">
-        <a href="#" onclick="first(); return false;">Учёба</a>
-        <a href="#" onclick="second(); return false;">Отдых</a>
-        <a href="#" onclick="third(); return false;">Хобби</a>
-        <a href="#" onclick="fourth(); return false;">Путешествия</a>
+        <a href="#" onclick="first(); return false;">Съёмки</a>
+        <a href="#" onclick="second(); return false;">Мастерская</a>
+        <a href="#" onclick="third(); return false;">Выставки</a>
+        <a href="#" onclick="fourth(); return false;">Поездки</a>
     </div>
 
     <div id="submenu1" class="submenu">
-        <a href="#">Конспекты</a>
-        <a href="#">Упражнения</a>
-        <a href="#">Зачёты</a>
+        <a href="#">Уличный портрет</a>
+        <a href="#">Архитектура</a>
+        <a href="#">Ночная съёмка</a>
     </div>
 
     <div id="submenu2" class="submenu">
-        <a href="#">Киносезон</a>
-        <a href="#">Любимые треки</a>
-        <a href="#">Вечерние прогулки</a>
+        <a href="#">Работа со светом</a>
+        <a href="#">Обработка кадров</a>
+        <a href="#">Печать снимков</a>
     </div>
 
     <div id="submenu3" class="submenu">
-        <a href="#">Графика</a>
-        <a href="#">Натюрморты</a>
-        <a href="#">Хореография</a>
+        <a href="#">Афиша</a>
+        <a href="#">Архив проектов</a>
+        <a href="#">Приём работ</a>
     </div>
 
     <div id="submenu4" class="submenu">
-        <a href="#">Европа</a>
-        <a href="#">Азия</a>
-        <a href="#">Америка</a>
+        <a href="#">На озёра</a>
+        <a href="#">В горы</a>
+        <a href="#">К маяку</a>
     </div>
 
     <main>
-        <h2>Анкета студента</h2>
+        <h2>Заявка в фотоклуб</h2>
 
-        <p>Заполните информацию о себе:</p>
+        <p>Укажите полное имя для именной карточки участника.</p>
 
         <form>
-            <label>Фамилия:</label>
+            <label>Ваша фамилия</label>
             <input type="text" onclick="info('Фамилия')" placeholder="Введите фамилию">
 
-            <label>Имя:</label>
+            <label>Ваше имя</label>
             <input type="text" onclick="info('Имя')" placeholder="Введите имя">
 
-            <label>Отчество:</label>
+            <label>Ваше отчество</label>
             <input type="text" onclick="info('Отчество')" placeholder="Введите отчество">
 
             <button type="button" onclick="alert('Данные заполнены!')">
-                Отправить
+                Подтвердить
             </button>
         </form>
     </main>
 
     <footer>
-        Учебный проект | 2026
+        Фотоклуб «Выдержка» · Сезон 2026
     </footer>
 
 </body>
